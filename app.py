@@ -27,7 +27,7 @@ with st.sidebar:
     use_sample = uploaded is None
     if use_sample:
         st.caption("No file yet — showing the sample course.")
-    goal_text = st.text_input("Goal time (m:ss or h:mm:ss)", value="39:00")
+    goal_text = st.text_input("Goal time (m:ss or h:mm:ss)", value="4:00:00")
     unit = st.radio("Splits", ["km", "mile"], horizontal=True)
     st.divider()
     st.caption(
