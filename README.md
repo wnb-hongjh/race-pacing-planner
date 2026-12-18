@@ -4,7 +4,8 @@
 
 When I started running half marathons, I learned how easy it is to go out too fast and pay for it later, especially on hilly courses. This app reads a course's elevation and tells you how fast to run each kilometer (or mile) so that your **effort** stays the same: slower on the climbs, faster on the descents, and still finishing on your goal time.
 
-![App screenshot](screenshot.png)
+<img width="1193" height="1338" alt="screenshot" src="https://github.com/user-attachments/assets/9dd0d812-b93a-4efc-9c54-49142153e3c9" />
+
 
 ## Features
 
